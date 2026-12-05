@@ -210,18 +210,10 @@ exe版：v1.0.2のみレシート店名変更機能が利用可能（店員モ�
 ## 情報
 動作確認済みPythonバージョン
 
-3.12
+3.15.2
 
 ビルドコマンド（pyinstaller）
 
 pyinstaller --noconfirm --onefile --windowed --clean --collect-all cv2 --collect-all pyzbar --collect-all PyQt5 セルフレジ風アプリ.py
 
-### このアプリはChatGPTを使用しています　
-
-
-## リンク
-
-ホームページ
-
-https://sites.google.com/view/qweryuiopasdfghjklzxcvbnm/%E3%83%9B%E3%83%BC%E3%83%A0
-
+### このアプリはChatGPTを使用して作成されています。
